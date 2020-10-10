@@ -7,7 +7,7 @@
 **dátum:** 10.10.2020
 **čas:** 8:00
 **prítomní:** všetci
-** Rozdelenie úloh**
+## ** Rozdelenie úloh**
 
 ***
 **Martin:**

@@ -10,7 +10,7 @@
 ##  Rozdelenie úloh
 
 ***
-**Martin:**
+**Martin:** Pozrie katalógy z minulých rokov a spraví osnovu
 **Marek:**
 **Lukáš:**
 **Claudia:**

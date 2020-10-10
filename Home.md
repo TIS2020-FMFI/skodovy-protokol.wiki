@@ -1,7 +1,7 @@
 # Zápisnica 10 10 2020
 
 ***
-# ** Zápisnica stretnutia tímu**
+#  Zápisnica stretnutia tímu
 
 ***
 **dátum:** 10.10.2020

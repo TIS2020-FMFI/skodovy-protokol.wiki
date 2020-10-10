@@ -11,6 +11,6 @@
 
 ***
 **Martin:** Pozrie katalógy z minulých rokov a spraví osnovu
-**Marek:**
-**Lukáš:**
-**Claudia:**
+**Marek:** Stretnutie s klientom
+**Lukáš:** Stretnutie s klientom
+**Claudia:** Stretnutie s klientom
